@@ -2,7 +2,7 @@ export const STACK = {
   frontend: 'React, TypeScript, micro-frontends (monorepo, pnpm workspaces), Ably',
   backend: 'Java, Spring Boot, Spring Data JPA, GraphQL (Apollo), Node.js',
   messaging: 'Apache Kafka (Confluent)',
-  data: 'PostgreSQL',
+  data: 'PostgreSQL, Redis',
   devops: 'Docker, Helm, GKE, Azure Pipelines',
   testing: 'JUnit, Mockito, Jest, Vitest',
 }
