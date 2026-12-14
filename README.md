@@ -19,13 +19,13 @@ Other scripts: `npm run build`, `npm run lint`, `npm run format`.
 
 ## Contact form
 
-The terminal in the contact section posts messages to a [Formspree](https://formspree.io) form. The endpoint is set in `.env`:
+The terminal in the contact section posts messages to a [Formspree](https://formspree.io) form. Copy `.env.example` to `.env` and set your own form endpoint:
 
 ```
-VITE_CONTACT_ENDPOINT=https://formspree.io/f/<form-id>
+VITE_CONTACT_ENDPOINT=https://formspree.io/f/your-form-id
 ```
 
-The value is public by design. Restrict the form to the site's domain in the Formspree settings.
+On Vercel, set the same variable under Settings → Environment Variables. Restrict the form to the site's domain in the Formspree settings.
 
 ## Content
 
